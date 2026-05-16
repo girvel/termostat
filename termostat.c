@@ -11,7 +11,7 @@
 
 int main() {
     int tty_fd = open("/dev/tty", O_RDONLY);
-    if (tty_fd == 1) {
+    if (tty_fd == -1) {
         perror("unable to open the terminal device");
         return 1;
     }
